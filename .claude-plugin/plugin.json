@@ -1,0 +1,10 @@
+{
+  "name": "structured-output",
+  "version": "0.1.0",
+  "description": "Define a schema first and make machine-consumed output conform to it (tool args, payloads, extraction, agent handoffs), instead of free text you then regex.",
+  "author": { "name": "Gabriel Zavelinski" },
+  "homepage": "https://github.com/Zavelinski/structured-output",
+  "repository": "https://github.com/Zavelinski/structured-output",
+  "license": "MIT",
+  "keywords": ["claude-code","claude-code-skill","claude-code-plugin","claude","anthropic","ai-agents","structured-output","json-schema","tool-use","skill"]
+}

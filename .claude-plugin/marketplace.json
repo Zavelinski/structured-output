@@ -1,0 +1,8 @@
+{
+  "name": "structured-output",
+  "owner": { "name": "Gabriel Zavelinski" },
+  "metadata": { "description": "Marketplace hosting the structured-output plugin." },
+  "plugins": [
+    { "name": "structured-output", "description": "Define a schema first and make machine-consumed output conform to it (tool args, payloads, extraction, agent handoffs), instead of free text you then regex.", "version": "0.1.0", "author": { "name": "Gabriel Zavelinski" }, "source": "./", "category": "productivity", "homepage": "https://github.com/Zavelinski/structured-output" }
+  ]
+}
